@@ -4,7 +4,7 @@
 
 ### Downloading from Sonatype
  
-To download the package from [Sonatype](https://oss.sonatype.org/content/groups/public/org/smartregister/opensrp-client-native-form/) simply do the following
+To download the package from [Sonatype](https://oss.sonatype.org/content/groups/public/org/smartregister/opensrp-client-anc/) simply do the following
 
 **STEP 1**
 
