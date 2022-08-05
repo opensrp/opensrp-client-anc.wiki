@@ -14,4 +14,4 @@ This view contains all contacts information as a section list view of the follow
 ### Contacts
 This is a section list view showing list of contact information starting with most recent contact `labelled Last Contact`.
 ### Tasks
-This is a list of all recommended tests mentioned 
+This is a list of all recommended tests mentioned [here](https://github.com/OpenSRP/opensrp-client-anc/wiki/start-contact)
