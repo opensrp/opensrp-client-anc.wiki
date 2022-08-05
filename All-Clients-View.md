@@ -7,3 +7,11 @@ This is a vertical pageable and scrollable widget consisting of a list of all sa
  * Start Contact
 *  Contact 2
 *  Last Contact date in` DD/MM/YYYY` format
+
+On each client widget, a summary page is displayed containing the following tabs:
+### Overview
+This view contains all contacts information as a section list view of the following sections:` Current Pregnancy`, `Obstetric History`, `Medical History`, `Weight`, `Medications`, `Hospital Referal Reasons`, `Risks and Diagnosis`, `Physiological symptoms `, `Immunisation status among others`
+### Contacts
+This is a section list view showing list of contact information starting with most recent contact `labelled Last Contact`.
+### Tasks
+This is a list of all recommended tests mentioned 
