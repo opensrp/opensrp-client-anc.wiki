@@ -22,7 +22,7 @@ Add the latest version of Client ANC library on the dependency section of your `
 
 dependencies {
     //....
-    implementation "org.smartregister:opensrp-client-anc::$nativeFormVersion"
+    implementation "org.smartregister:opensrp-client-anc::$ancVersion"
     //....
 
 }
