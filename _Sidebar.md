@@ -7,7 +7,7 @@ views
 * [Sync](https://github.com/OpenSRP/opensrp-client-anc/wiki/sync)
 * [Clients](https://github.com/OpenSRP/opensrp-client-anc/wiki/all-clients-view)
 * [Start Contact](https://github.com/OpenSRP/opensrp-client-anc/wiki/start-contact)
-* [Search](https://github.com/OpenSRP/oopensrp-client-anc/wiki/client-search)
+* [Search](https://github.com/OpenSRP/opensrp-client-anc/wiki/client-search)
 * [Client-registration](https://github.com/opensrp-client-anc/wiki/client-registration)
 * [Library](https://github.com/OpenSRP/opensrp-client-anc/wiki/library)
 * [Me section](https://github.com/OpenSRP/opensrp-client-anc/wiki/me-section)
