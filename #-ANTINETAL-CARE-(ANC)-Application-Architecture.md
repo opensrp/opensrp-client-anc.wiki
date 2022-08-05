@@ -1,1 +1,0 @@
-# ANTINETAL CARE (ANC) Application Architecture
