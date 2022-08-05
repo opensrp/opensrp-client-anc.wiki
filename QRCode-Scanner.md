@@ -1,0 +1,1 @@
+This page view helps you search a client by their qr-code and requires a real android device to be able to work. On clicking a button on the top left corner of your application, it prompts you to allow camera and if already allowed, it launches camera on an android device. 
