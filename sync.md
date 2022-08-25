@@ -1,4 +1,4 @@
-On loggin in to the application sync starts immediately after a few seconds.
+On logging in to the application sync starts immediately after a few seconds. You can also start sync by clicking on refresh icon at the top right section on the android app
 The following is data that it synced from [opensrp server web anc database](https://github.com/opensrp/opensrp-server-web) to anc client app.
 * List of all clients existing and active.
 * Contact data for all completed contacts
