@@ -5,4 +5,4 @@ The following is data that it synced from [opensrp server web anc database](http
 * User assigned location
 * Site Characteristics
 * Population Characteristics
-Among other hidden information needed by the client application
+Among other hidden information needed by the client application. See [these](https://github.com/opensrp/opensrp-client-core/tree/master/opensrp-core/src/main/java/org/smartregister/sync) to understand more about client syncing.
