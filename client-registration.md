@@ -12,4 +12,4 @@ It consists of the following widgets
 1. An edittext Alternate Contact name
 1. An edittext Alternate Phone number
 1. A checkbox for Co-habitants
-All these widgets are provide by [opensrp-client-native-form ](https://github.com/opensrp/opensrp-client-native-form/wiki)
+* All these widgets are provide by [opensrp-client-native-form ](https://github.com/opensrp/opensrp-client-native-form/wiki)
