@@ -1,5 +1,5 @@
 # About this wiki
-This wiki contains documentation for OpenSRP Native form from version 1.x
+This wiki contains documentation for OpenSRP WHO ANC 
 
 ## What is OpenSRP Antinetal Care
 ANC is an android client library build in java to track expectant mothers' pregnancy progress
